@@ -4,7 +4,7 @@ A lightweight tool that detects Cheat clients through memory, installed mods, an
 
 ## Credits
 
-* **tonynoh** — contributed several detections.
+* **tonynoh** - contributed detections.
 
 ## VirusTotal
 
